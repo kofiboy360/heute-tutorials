@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "package": "dist/heute-tutorials-1.0.0.zip",
+  "description": "Narrated video tutorials of HEUTE HQ for admins and staff, with a Help & tutorials page inside HQ.",
+  "homepage": "https://ymlktechnologies.com",
+  "requires": "6.2",
+  "tested": "7.1",
+  "requires_php": "7.4",
+  "released": "2026-12-03",
+  "changelog": "<h4>1.0.0</h4><ul><li>First release: 14 tutorials (9 for everyone, 5 for admins) and a Help &amp; tutorials page in HEUTE HQ.</li></ul>"
+}
